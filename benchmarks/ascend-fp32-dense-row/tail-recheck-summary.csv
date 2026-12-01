@@ -1,0 +1,5 @@
+case,q,history,top_k,layout,pattern,return_values,eligible_rows,npu,baseline_initial_p95_us,candidate_initial_p95_us,baseline_recheck_p95_us,candidate_recheck_p95_us,recheck_delta_us
+1042,80,2047,511,mixed,infinity,0,0,4,11.469,17.407,11.494,12.845,1.351
+1803,1024,4095,2049,mixed,bimodal,0,0,4,44.147,49.676,43.617,43.674,0.057
+1832,1024,5441,513,mixed,signedzero,0,0,4,47.522,53.318,46.438,46.32,-0.118
+1922,16384,100,512,mixed,infinity,0,0,4,413.912,418.971,412.246,412.627,0.381
